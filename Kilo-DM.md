@@ -5,6 +5,8 @@ This implementation of BMC control software is really a collection of a few soft
 * cacao
 * BMC-interface
 
+Note about calibration files.
+
 # Powering on
 
 **Wear a heel grounding strap and use an ESD wrist strap whenever handling the DM or the DM driver.**
@@ -13,7 +15,7 @@ This implementation of BMC control software is really a collection of a few soft
 2. Plug in the USB cable from the Arduino humidity monitor into corona
 3. Launch the humidity monitor process on corona
    1. In a shell session, call `arduino &`
-   2. In the window that pops up, load the humidity monitor sketch: `File > Examples > DHT > DHTtester
+   2. In the window that pops up, load the humidity monitor sketch: `File > Examples > DHT > DHTtester`
    3. Verify and upload the sketch (check mark and arrow icons)
    4. Launch the monitor (magnifying glass icon)
 4. When relative humidity drops below 10%, use the switch on the rear side of the driver to power on the 1K. (The driver is ESD sensitive, so you'd better be wearing a heel and wrist strap! I normally use the attachable alligator clips to ground myself to the driver rack.)
@@ -23,14 +25,20 @@ This implementation of BMC control software is really a collection of a few soft
 
 # Powering off
 
-1. ctrl + c to kill the DM process
-2. power off driver (ESD SAFETY)
-3. turn off DM air
-4. unplug arduino usb cable from back of corona
+**Wear a heel grounding strap and use an ESD wrist strap whenever handling the DM or the DM driver.**
+
+1. In the shell window with the DM control process, hit ctrl + c to stop the DM. This will zero out the DM and safely close the driver connection.
+2. Power off driver with the switch on the back (while practicing ESD safety).
+3. Shut off the DM dry air flow at the wall.
+4. Unplug the Arduino USB cable from the back of corona.
 
 # Setting a flat
 
-loadfits /path/to/flat.fits
+On corona, the flats defined in front of the Zygo are kept at `/home/lab/github/bmc_kilo_calibration/flats`.
+
+To set the flat, call: `/home/lab/github/BMC-interface/loadfits </path/to/flat.fits> <shared memory name>`
+
+For example, to load the latest "full" flat into a shared memory image named "kilo": `/home/lab/github/BMC-interface/loadfits /home/lab/github/bmc_kilo_calibration/flats/flat_BMC1K_2020_01_16_full.fits kilo`
 
 # Sending commands
 
