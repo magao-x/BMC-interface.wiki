@@ -5,7 +5,7 @@ This implementation of BMC control software is really a collection of a few soft
 * cacao
 * BMC-interface
 
-Note about calibration files.
+Note about calibration files. Installing cacao, etc. imagestreamiowrap
 
 # Powering on
 
@@ -44,11 +44,20 @@ For example, to load the latest "full" flat into a shared memory image named "ki
 
 ## using predefined shell scripts
 
-loadfits, setpix, etc.
+Two (moderately useful) scripts are bundled with the BMC-interface code, which can be called from the command line:
+* `./loadfits /path/to/fitsfile.fits <shared memory name>`
+* `./setpix val x y <shared memory name>`
 
 ## in the cacao CLI
 
-launch cacao CLI, setpix, imzero, etc.
+* Launch the cacao CLI: `cacao`
+* Read in the shmim. Here I assume it's named "kilo": `readshmim kilo`
+* Check the shape of the shmim: `listim`
+* Set a single actuator: `setpix kilo value x y`
+* Zero out the DM: `imzero kilo`
+* Load in a fits file and copy it to the shmim:
+    * `loadfits /path/to/fits/file.fits im`
+    * `cp im kilo`
 
 ## in python
 
@@ -59,5 +68,3 @@ imagestreamiowrap, etc. (maybe use magpyx)
 zygo-automation package, mounting shared network drive (copy /etc/fstab entry)
 
 notebooks for collecting influence functions, flattening in closed loop, etc?
-
-
