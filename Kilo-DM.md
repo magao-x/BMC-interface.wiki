@@ -54,7 +54,7 @@ launch cacao CLI, setpix, imzero, etc.
 
 imagestreamiowrap, etc. (maybe use magpyx)
 
-# Coordination with Zygo measurements
+# Zygo Calibration
 
 zygo-automation package, mounting shared network drive (copy /etc/fstab entry)
 
