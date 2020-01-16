@@ -63,6 +63,12 @@ Two (moderately useful) scripts are bundled with the BMC-interface code, which c
 
 imagestreamiowrap, etc. (maybe use magpyx)
 
+* conda activate
+* ipython
+* import magpyx
+* connect to shmim
+* update shmim
+
 # Zygo Calibration
 
 zygo-automation package, mounting shared network drive (copy /etc/fstab entry)
