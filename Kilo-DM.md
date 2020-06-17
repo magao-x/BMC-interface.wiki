@@ -79,6 +79,8 @@ notebooks for collecting influence functions, flattening in closed loop, etc?
 
 See [Powering On](#powering-on) for directions on starting the humidity monitor up.
 
+The original sketch can be found [here](https://github.com/adafruit/DHT-sensor-library/blob/master/examples/DHTtester/DHTtester.ino).
+
 Wiring setup, in case of unplanned disassembly:
 
 ```
