@@ -81,7 +81,7 @@ See [Powering On](#powering-on) for directions on starting the humidity monitor 
 
 The original sketch can be found [here](https://github.com/adafruit/DHT-sensor-library/blob/master/examples/DHTtester/DHTtester.ino).
 
-Wiring setup, in case of unplanned disassembly:
+Wiring setup, in case of unscheduled disassembly:
 
 ```
 Connect pin 1 (on the left) of the sensor to +5V
