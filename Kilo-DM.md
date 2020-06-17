@@ -77,7 +77,9 @@ notebooks for collecting influence functions, flattening in closed loop, etc?
 
 # Humidity Tester
 
-Connection setup:
+See [Powering On](#powering-on) for directions on starting the humidity monitor up.
+
+Wiring setup:
 
 ```
 #define DHTPIN 2
