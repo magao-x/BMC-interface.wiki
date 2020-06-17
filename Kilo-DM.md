@@ -88,3 +88,6 @@ Connect pin 2 of the sensor to whatever your DHTPIN is
 Connect pin 4 (on the right) of the sensor to GROUND
 Connect a 10K resistor from pin 2 (data) to pin 1 (power) of the sensor
 ```
+
+<img src="https://user-images.githubusercontent.com/9747236/84945054-c1c90500-b0b4-11ea-8125-d486814980e3.png" width="500px" />
+
