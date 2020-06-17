@@ -79,7 +79,7 @@ notebooks for collecting influence functions, flattening in closed loop, etc?
 
 See [Powering On](#powering-on) for directions on starting the humidity monitor up.
 
-Wiring setup:
+Wiring setup, in case of unplanned disassembly:
 
 ```
 Connect pin 1 (on the left) of the sensor to +5V
