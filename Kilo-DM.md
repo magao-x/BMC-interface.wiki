@@ -69,6 +69,12 @@ imagestreamiowrap, etc. (maybe use magpyx)
 * connect to shmim
 * update shmim
 
+# Viewing Image Streams
+
+In a new shell window, follow these steps to pull up a viewer:
+1. `source activate py37`
+2. `shmview /tmp/<image stream>.im.shm &` (most likely, `shmview /tmp/kilo.im.shm &`)
+
 # Zygo Calibration
 
 zygo-automation package, mounting shared network drive (copy /etc/fstab entry)
