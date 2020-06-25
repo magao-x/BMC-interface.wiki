@@ -40,6 +40,8 @@ To set the flat, call: `/home/lab/github/BMC-interface/loadfits </path/to/flat.f
 
 For example, to load the latest "full" flat into a shared memory image named "kilo": `/home/lab/github/BMC-interface/loadfits /home/lab/github/bmc_kilo_calibration/flats/flat_BMC1K_2020_01_16_full.fits kilo`
 
+A second example, a flat that doesn't correct for defocus: `/home/lab/github/BMC-interface/loadfits /home/lab/github/bmc_kilo_calibration/flats/flat_BMC1K_2020_01_16_defocus.fits kilo`
+
 # Sending commands
 
 ## using predefined shell scripts
