@@ -83,7 +83,7 @@ zygo-automation package, mounting shared network drive (copy /etc/fstab entry)
 
 notebooks for collecting influence functions, flattening in closed loop, etc?
 
-# Humidity Tester
+# Humidity Monitor
 
 See [Powering On](#powering-on) for directions on starting the humidity monitor up.
 
@@ -102,3 +102,6 @@ Connect a 10K resistor from pin 2 (data) to pin 1 (power) of the sensor
 
 <img src="https://user-images.githubusercontent.com/9747236/84945054-c1c90500-b0b4-11ea-8125-d486814980e3.png" width="500px" />
 
+## Troubleshooting the humidity monitor
+
+If the sketch upload fails with an error of the sort `avrdude: stk500_recv(): programmer is not responding`, make sure the right serial port is selected. In the Arduino interface, navigate to the dropdown menu Tools > Serial Port and select `/dev/ttyACMO`. Then try re-uploading the sketch and launching the serial monitor.
