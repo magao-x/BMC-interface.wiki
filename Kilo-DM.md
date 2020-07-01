@@ -42,6 +42,8 @@ For example, to load the latest "full" flat into a shared memory image named "ki
 
 A second example, a flat that doesn't correct for defocus: `/home/lab/github/BMC-interface/loadfits /home/lab/github/bmc_kilo_calibration/flats/flat_BMC1K_2020_01_16_defocus.fits kilo`
 
+Current best flat: `/home/lab/github/bmc_kilo_calibration/flats/flat_BMC1K_2020_07_01_testbed_v2.fits`
+
 # Sending commands
 
 ## using predefined shell scripts
