@@ -109,3 +109,14 @@ Connect a 10K resistor from pin 2 (data) to pin 1 (power) of the sensor
 ## Troubleshooting the humidity monitor
 
 If the sketch upload fails with an error of the sort `avrdude: stk500_recv(): programmer is not responding`, make sure the right serial port is selected. In the Arduino interface, navigate to the dropdown menu Tools > Serial Port and select `/dev/ttyACMO`. Then try re-uploading the sketch and launching the serial monitor.
+
+# Eye-Doctoring
+
+As user `xsup` run:
+1. `dm_eye_doctor 7626 kiloModes camtip 10 2 .5`
+2. `dm_eye_doctor 7626 kiloModes camtip 10 2...10 0.5`
+3. `dm_eye_doctor 7626 kiloModes camtip 10 2...35 0.05`
+
+For more details on how to run the eye doctor, look [here](https://github.com/magao-x/magpyx/wiki/The-Eye-Doctor#best-practice)
+
+If it seems like the solution is diverging or modes are coupled, see the `beam_footprint.ipynb` Jupyter notebook in the xsup home directory on corona for an example of how to measure the beam footprint and redefine the basis set on this footprint. (eventually this will become a proper piece of code or else get moved to github)
