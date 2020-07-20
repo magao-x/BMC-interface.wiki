@@ -117,6 +117,8 @@ As user `xsup` run:
 2. `dm_eye_doctor 7626 kiloModes camtip 10 2...10 0.5`
 3. `dm_eye_doctor 7626 kiloModes camtip 10 2...35 0.05`
 
+To save the results as a new flat, run `dm_eye_doctor_update_flat kilo`. This should automatically zero out the eye doctor channel and reload the flat in the appropriate channel. It'll throw an error about timing out, but that can be ignored.
+
 For more details on how to run the eye doctor, look [here](https://github.com/magao-x/magpyx/wiki/The-Eye-Doctor#best-practice)
 
 If it seems like the solution is diverging or modes are coupled, see the `beam_footprint.ipynb` Jupyter notebook in the xsup home directory on corona for an example of how to measure the beam footprint and redefine the basis set on this footprint. (eventually this will become a proper piece of code or else get moved to github)
