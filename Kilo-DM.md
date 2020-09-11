@@ -114,7 +114,7 @@ If the sketch upload fails with an error of the sort `avrdude: stk500_recv(): pr
 
 As user `xsup` run:
 1. `dm_eye_doctor 7626 kiloModes camtip 10 2 .5`
-2. `dm_eye_doctor 7626 kiloModes camtip 10 2...10 0.5`
+2. `dm_eye_doctor 7626 kiloModes camtip 10 2...10 0.25`
 3. `dm_eye_doctor 7626 kiloModes camtip 10 2...35 0.05`
 
 To save the results as a new flat, run `dm_eye_doctor_update_flat kilo`. This should automatically zero out the eye doctor channel and reload the flat in the appropriate channel. It'll throw an error about timing out, but that can be ignored.
